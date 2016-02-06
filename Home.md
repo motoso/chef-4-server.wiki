@@ -5,7 +5,7 @@
   - `knife cookbook site install yum`とか．
   - [yum Cookbook - Chef Supermarket](https://supermarket.chef.io/cookbooks/yum#knife)
 - epelはもうこれでは入らない
-```
+```json
 {
     "run_list":[
       "yum::epel"
